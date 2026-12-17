@@ -1,0 +1,4 @@
+Subscriptions can be cancelled any time from the billing portal.
+Cancellation stops future renewals but does not issue a prorated refund
+unless required by local consumer law. Access continues until the end of
+the current billing period after cancellation is confirmed.

@@ -1,0 +1,4 @@
+Starter plan is $19 per month for small teams.
+Pro plan is $49 per month and includes priority support plus higher
+ingestion quotas for RAG workloads. Enterprise pricing is available
+for multi-region deployments and dedicated vector capacity.
